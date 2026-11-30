@@ -6,7 +6,7 @@
 <body><main><h1>Control Tower Log-PI</h1><p id="estado" role="status">Carregando o histórico do painel…</p><progress id="progresso"></progress><button id="tentar" hidden onclick="location.reload()">Tentar novamente</button><noscript>Ative JavaScript para abrir o painel.</noscript></main>
 <script>
 (async()=>{
-  const arquivos=["dados/127e8e6016b62beb4d12f045.gz", "dados/9a72d983536adc27f8babb1e.gz", "dados/a72e7cf7e29bd7c7b5d98281.gz", "dados/d725b6ae47f7be1a4c410b89.gz", "dados/c7098508d3d36c5d40a51ff3.gz", "dados/07a3527ee77c57a108a7f459.gz", "dados/22feb5930eb67d7030832058.gz"],estado=document.getElementById('estado'),barra=document.getElementById('progresso');
+  const arquivos=["dados/8db2c95f0bca72819f4e9c03.gz", "dados/ed6e67a440e746c2fade64b0.gz", "dados/c3a1f061ae7bb460b45858e4.gz", "dados/6a21c527d1af436267910402.gz", "dados/9f0edea26c60a6b11f34d248.gz", "dados/0bd4e803e59e47ea2e5faf6e.gz", "dados/19081190505f7b996d3cb9ce.gz"],estado=document.getElementById('estado'),barra=document.getElementById('progresso');
   try {
     if(typeof DecompressionStream==='undefined')throw Error('Abra o painel em uma versão atual do Chrome, Edge, Firefox ou Safari.');
     barra.max=arquivos.length;barra.value=0;
