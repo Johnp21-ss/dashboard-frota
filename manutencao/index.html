@@ -6,7 +6,7 @@
 <body><main><h1>Control Tower Log-PI</h1><p id="estado" role="status">Carregando o histórico do painel…</p><progress id="progresso"></progress><button id="tentar" hidden onclick="location.reload()">Tentar novamente</button><noscript>Ative JavaScript para abrir o painel.</noscript></main>
 <script>
 (async()=>{
-  const arquivos=["dados/7f43889679258426648a053a.gz", "dados/d18024c759ef7ae80ef5eb1b.gz", "dados/9a3a0a86eaca7a70acb444cb.gz", "dados/d15f48ee9801b2e32efd99c8.gz"],estado=document.getElementById('estado'),barra=document.getElementById('progresso');
+  const arquivos=["dados/2388c12a1ca263b51dbaa3ee.gz", "dados/6c661e946bddba2a7561400b.gz", "dados/f78e699b7620b4280ba42eef.gz", "dados/e065a154006c8d10949c5434.gz"],estado=document.getElementById('estado'),barra=document.getElementById('progresso');
   try {
     if(typeof DecompressionStream==='undefined')throw Error('Abra o painel em uma versão atual do Chrome, Edge, Firefox ou Safari.');
     barra.max=arquivos.length;barra.value=0;
